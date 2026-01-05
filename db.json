@@ -1,0 +1,617 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "title": "Getting Started with HTML and CSS",
+      "body": "Learn the building blocks of the web and how to structure and style pages."
+    },
+    {
+      "id": "3",
+      "title": "JavaScript Essentials for Fullstack Developers",
+      "body": "Key language features, modern syntax (ES6+), and best practices."
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "name": "Apple",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "2",
+      "name": "Banana",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "3",
+      "name": "Carrot",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "4",
+      "name": "Tomato",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "5",
+      "name": "Spinach",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "6",
+      "name": "Broccoli",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "7",
+      "name": "Grapes",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "8",
+      "name": "Blueberry",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "9",
+      "name": "Strawberry",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "10",
+      "name": "Mango",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "11",
+      "name": "Papaya",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "12",
+      "name": "Pineapple",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "13",
+      "name": "Orange",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "14",
+      "name": "Lemon",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "15",
+      "name": "Lime",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "16",
+      "name": "Cherry",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "17",
+      "name": "Peach",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "18",
+      "name": "Pear",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "19",
+      "name": "Plum",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "20",
+      "name": "Apricot",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "21",
+      "name": "Kiwi",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "22",
+      "name": "Watermelon",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "23",
+      "name": "Cantaloupe",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "24",
+      "name": "Avocado",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "25",
+      "name": "Pomegranate",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "26",
+      "name": "Guava",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "27",
+      "name": "Fig",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "28",
+      "name": "Date",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "29",
+      "name": "Raspberry",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "30",
+      "name": "Blackberry",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "31",
+      "name": "Bell Pepper",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "32",
+      "name": "Cucumber",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "33",
+      "name": "Zucchini",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "34",
+      "name": "Pumpkin",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "35",
+      "name": "Sweet Potato",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "36",
+      "name": "Beetroot",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "37",
+      "name": "Onion",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "38",
+      "name": "Garlic",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "39",
+      "name": "Ginger",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "40",
+      "name": "Turmeric",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "41",
+      "name": "Cauliflower",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "42",
+      "name": "Cabbage",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "43",
+      "name": "Lettuce",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "44",
+      "name": "Arugula",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "45",
+      "name": "Kale",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "46",
+      "name": "Celery",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "47",
+      "name": "Asparagus",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "48",
+      "name": "Peas",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "49",
+      "name": "Corn",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "50",
+      "name": "Edamame",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "51",
+      "name": "Mushroom",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "52",
+      "name": "Okra",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "53",
+      "name": "Bitter Gourd",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "54",
+      "name": "Radish",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "55",
+      "name": "Turnip",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "56",
+      "name": "Yam",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "57",
+      "name": "Artichoke",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "58",
+      "name": "Leek",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "59",
+      "name": "Chives",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "60",
+      "name": "Scallion",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "61",
+      "name": "Brussels Sprout",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "62",
+      "name": "Eggplant",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "63",
+      "name": "Snow Peas",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "64",
+      "name": "Sugarcane",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "65",
+      "name": "Sapodilla",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "66",
+      "name": "Starfruit",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "67",
+      "name": "Dragon Fruit",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "68",
+      "name": "Passion Fruit",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "69",
+      "name": "Lychee",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "70",
+      "name": "Longan",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "71",
+      "name": "Jackfruit",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "72",
+      "name": "Custard Apple",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "73",
+      "name": "Gooseberry",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "74",
+      "name": "Tamarind",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "75",
+      "name": "Mulberry",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "76",
+      "name": "Jamun",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "77",
+      "name": "Nectarine",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "78",
+      "name": "Persimmon",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "79",
+      "name": "Durian",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "80",
+      "name": "Rambutan",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "81",
+      "name": "Olive",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "82",
+      "name": "Pearl Millet",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "83",
+      "name": "Sorghum",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "84",
+      "name": "Barley",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "85",
+      "name": "Oats",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "86",
+      "name": "Quinoa",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "87",
+      "name": "Buckwheat",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "88",
+      "name": "Brown Rice",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "89",
+      "name": "Black Rice",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "90",
+      "name": "Red Rice",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "91",
+      "name": "Chickpea",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "92",
+      "name": "Lentil",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    },
+    {
+      "id": "93",
+      "name": "Kidney Bean",
+      "color": "Purple",
+      "vitamin": "Antioxidants"
+    },
+    {
+      "id": "94",
+      "name": "Black Bean",
+      "color": "Blue",
+      "vitamin": "Anthocyanins"
+    },
+    {
+      "id": "95",
+      "name": "Pinto Bean",
+      "color": "White",
+      "vitamin": "Potassium"
+    },
+    {
+      "id": "96",
+      "name": "Soybean",
+      "color": "Brown",
+      "vitamin": "Fiber"
+    },
+    {
+      "id": "97",
+      "name": "White Bean",
+      "color": "Red",
+      "vitamin": "Vitamin C"
+    },
+    {
+      "id": "98",
+      "name": "Peanut",
+      "color": "Green",
+      "vitamin": "Vitamin K"
+    },
+    {
+      "id": "99",
+      "name": "Almond",
+      "color": "Yellow",
+      "vitamin": "Vitamin B6"
+    },
+    {
+      "id": "100",
+      "name": "Cashew",
+      "color": "Orange",
+      "vitamin": "Vitamin A"
+    }
+  ],
+  "users": []
+}
